@@ -1,0 +1,11 @@
+{
+  "dict": [
+    ["بركان", "a volcano"],
+    ["شلال", "a waterfall"],
+    ["منارة", "a lighthouse"],
+    ["واحة", "a lush oasis"]
+  ],
+  "styles": {
+    "noir": { "en": "film noir style, high contrast black and white, venetian blind shadows", "ar": "نوار سينمائي أبيض وأسود" }
+  }
+}
